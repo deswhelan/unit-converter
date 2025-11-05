@@ -9,6 +9,7 @@ window.minsize(height=120, width=300)
 window.config(padx=25, pady=25)
 
 # add and configure labels
+# TODO: stretch - align miles_label and km_label
 miles_label = Label(text="Miles", font=FONT)
 miles_label.grid(column=3, row=1)
 
@@ -23,12 +24,13 @@ km_label.grid(column=3, row=2)
 
 # add and configure input
 miles_input = Entry()
+# TODO: stretch - grey out text and remove once focussed
 miles_input.insert(END, string="Enter miles here")
 miles_input.grid(column=2, row=1)
 
 # add and configure Calculate button
 def convert_miles_to_km():
-    miles = int(miles_input.get())
+    miles = float(miles_input.get())
     km = miles * 1.60934
     output_label.config(text=f"{km}")
 
