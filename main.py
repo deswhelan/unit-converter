@@ -2,6 +2,8 @@ from tkinter import *
 
 FONT = ("Arial", 16)
 
+# TODO: stretch - add another converter "mode", e.g. lbs to kg
+
 # configure window
 window = Tk()
 window.title("Mile to Km Converter")
